@@ -5,20 +5,20 @@
 class Html2markdown < Formula
   desc ""
   homepage ""
-  version "2.5.1"
+  version "2.5.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.1/html-to-markdown_Darwin_x86_64.tar.gz"
-      sha256 "a8dee1a191d13a4a67c0a26d6c393ad6e475aa8fcce02e792bcf027f57a1964b"
+      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Darwin_x86_64.tar.gz"
+      sha256 "9a9eadf6149d1669066d42edc2f0408138d15a4dc95759349c716171368097c7"
 
       define_method(:install) do
         bin.install "html2markdown"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.1/html-to-markdown_Darwin_arm64.tar.gz"
-      sha256 "d530a9cfe0e408285484d64c38c55b5987114bcdf3a303358e94d35af75118d7"
+      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Darwin_arm64.tar.gz"
+      sha256 "e38febfb29265f737876d8f016dd87c13b84220d5e1ac377c7109c35a75d30c2"
 
       define_method(:install) do
         bin.install "html2markdown"
@@ -28,15 +28,15 @@ class Html2markdown < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.1/html-to-markdown_Linux_x86_64.tar.gz"
-      sha256 "2d6be8c6d155c60b06254dd8b999cd0b114d1a05bf7eac511ed60cfeb012f087"
+      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Linux_x86_64.tar.gz"
+      sha256 "337588fd2f15b87869f1ad608506ab6b9ff5f65cf4cb33509ae07ab2852d5f80"
       define_method(:install) do
         bin.install "html2markdown"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.1/html-to-markdown_Linux_arm64.tar.gz"
-      sha256 "dfcb6623c49a59600a38957a4be783314f9732948a69c42409fbb125021a4773"
+      url "https://github.com/JohannesKaufmann/html-to-markdown/releases/download/v2.5.2/html-to-markdown_Linux_arm64.tar.gz"
+      sha256 "4fc380e0fd86c333e2168bb703eaddbfbbefe19c93be144ae6a5a239d50042bc"
       define_method(:install) do
         bin.install "html2markdown"
       end
